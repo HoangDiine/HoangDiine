@@ -129,10 +129,6 @@ Giá trị cốt lõi tôi mang lại là **giải pháp dựa trên dữ liệu
 
 ---
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=HoangDiine&show_icons=true&theme=tokyonight&hide_border=true" height="150" alt="GitHub Stats" />
-  <img src="https://streak-stats.demolab.com/?user=HoangDiine&theme=tokyonight&hide_border=true" height="150" alt="GitHub Streak" />
-</div>
 
 <br />
 
