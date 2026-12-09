@@ -16,9 +16,9 @@ At VinFast ADAS I own the dashboard of a four-task perception KPI platform.
 ## Experience
 
 **VinFast · ADAS** — Perception Evaluation Intern, dashboard owner · Nov – Dec 2026
-- Owned the web dashboard (React 19, TypeScript) of a perception KPI platform for 3D detection, lane, traffic-sign recognition and AEB/FCW; shipped across four releases to the v1.0 handover.
+- Owned the web dashboard (React 19, TypeScript, Three.js) of a perception KPI platform for 3D detection, lane, traffic-sign recognition and AEB/FCW; shipped across four releases to the v1.0 handover.
 - Built traceable ground-truth correction: change sets with two-person review, each merge creating a new immutable GT version.
-- Cut LiDAR payloads from 16 to 7 bytes per point to speed up the 3D / BEV viewer.
+- Sped up the 3D viewer with the platform owner: one nuScenes-mini LiDAR frame from 555 KB to 131 KB (int16 + gzip, within 5 mm).
 
 **VinUniversity · AI in Action** — AI Engineer Trainee, Perception & Autonomous Driving · Sep – Oct 2026
 - Camera–LiDAR fusion on Waymo: 0.136 m position RMSE versus 0.150 m LiDAR-only over 502 matched tracks.
